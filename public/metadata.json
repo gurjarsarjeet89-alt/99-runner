@@ -1,0 +1,6 @@
+{
+  "name": "99% Runner",
+  "description": "Bas Ek Aur Try! Original 2D endless runner game where a black-hoodie boy runs across Din, Shaam, and Raat to finish his stuck 99% download.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
